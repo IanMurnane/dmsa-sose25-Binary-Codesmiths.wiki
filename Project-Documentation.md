@@ -106,7 +106,47 @@ ER Diagram:
 ![](https://github.com/IanMurnane/dmsa-sose25-Binary-Codesmiths/blob/main/Documentation/Images/Database-ER-Diagram.png?raw=true)
 
 Sample Data:
-Predefined users, providers, and vehicles for testing.
+
+### Users
+
+| id  | name         | email                   | password_hash      | role     | created_at        | updated_at        |
+|-----|--------------|-------------------------|--------------------|----------|-------------------|-------------------|
+| 1   | John Doe     | [john.doe@example.com](mailto:john.doe@example.com)     | hashed_password_123 | user     | 2025-04-08 10:00:00 | 2025-04-08 10:00:00 |
+| 2   | Jane Smith   | [jane.smith@example.com](mailto:jane.smith@example.com)   | hashed_password_456 | user     | 2025-04-08 10:00:00 | 2025-04-08 10:00:00 |
+| 3   | Provider Inc.| [provider@example.com](mailto:provider@example.com)     | hashed_password_provider | provider | 2025-04-08 10:00:00 | 2025-04-08 10:00:00 |
+
+### Vehicles
+
+| id  | provider_id | vehicle_type | model            | status    | location | price_per_unit | billing_model | created_at        |
+|-----|-------------|--------------|------------------|-----------|----------|----------------|---------------|-------------------|
+| 1   | 3           | e-scooter    | Model X          | available | Berlin   | 2.50           | per_hour      | 2025-04-08 10:00:00 |
+| 2   | 3           | e-bike       | Model Y          | available | Berlin   | 5.00           | per_hour      | 2025-04-08 10:00:00 |
+| 3   | 3           | car          | Tesla Model 3    | available | Berlin   | 20.00          | per_hour      | 2025-04-08 10:00:00 |
+| 4   | 3           | bicycle      | Giant            | in_use    | Berlin   | 3.00           | per_hour      | 2025-04-08 10:00:00 |
+
+### Bookings
+
+| id  | user_id | vehicle_id | start_time           | end_time            | status      |
+|-----|---------|------------|----------------------|---------------------|-------------|
+| 1   | 1       | 1          | 2025-04-08 10:00:00  | 2025-04-08 11:00:00 | completed   |
+| 2   | 2       | 3          | 2025-04-08 11:00:00  | 2025-04-08 13:00:00 | in_progress |
+| 3   | 1       | 2          | 2025-04-08 13:00:00  | 2025-04-08 15:00:00 | cancelled   |
+
+### Payments
+
+| id  | booking_id | user_id | amount | payment_method | payment_time        |
+|-----|------------|---------|--------|----------------|---------------------|
+| 1   | 1          | 1       | 2.50   | credit_card    | 2025-04-08 10:00:00 |
+| 2   | 2          | 2       | 40.00  | paypal         | 2025-04-08 11:00:00 |
+| 3   | 3          | 1       | 10.00  | credit_card    | 2025-04-08 13:00:00 |
+
+### Ratings
+
+| id  | user_id | vehicle_id | rating | comment                                      | created_at        |
+|-----|---------|------------|--------|----------------------------------------------|-------------------|
+| 1   | 1       | 1          | 5      | Great experience with the e-scooter!         | 2025-04-08 10:00:00 |
+| 2   | 2       | 3          | 4      | Tesla was good, but the ride could be smoother. | 2025-04-08 11:00:00 |
+| 3   | 1       | 2          | 3      | The e-bike was okay, but it had some issues with the brakes. | 2025-04-08 13:00:00 |
 
 Deployment:
 
