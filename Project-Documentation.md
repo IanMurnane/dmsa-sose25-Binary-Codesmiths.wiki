@@ -102,7 +102,9 @@ Example JSON payloads for each endpoint.
 Database Design
 
 ER Diagram:
-Tables for Users, Providers, Vehicles, Bookings, and Payments.
+
+![](https://github.com/IanMurnane/dmsa-sose25-Binary-Codesmiths/blob/main/Documentation/Images/Database-ER-Diagram.png?raw=true)
+
 Sample Data:
 Predefined users, providers, and vehicles for testing.
 
