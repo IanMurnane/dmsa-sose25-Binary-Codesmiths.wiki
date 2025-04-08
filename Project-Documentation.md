@@ -19,48 +19,16 @@ Key Features:
 Description of the application functions you have implemented with reference to the task of the scenario (_Lab Assignment 2, Task 2.1_)
 }
 
-For Providers:
-- Register, view, edit, and delete vehicles.
-- Define vehicle types, pricing, and restrictions.
-- Monitor fleet status (location, availability).
-
-For Users:
-- Search for vehicles by location and filters.
-- Book and terminate vehicle usage.
-- Make payments and leave ratings.
-- View booking history.
-
-
-**Schema for Requirements:**
-  - **Unique Identifier:** (e.g., FR-01)
-  - **Name:** (e.g., Vehicle Registration)
-  - **Description:** (e.g., Providers can register vehicles for rental on the platform.)
-  - **Priority:** (e.g., High)
-  - **Actors/Roles:** (e.g., Providers)
-
-**Requirements List:**
-  - **FR-01:** Vehicle Registration
-    - Description: Providers can register vehicles for rental on the platform.
-    - Priority: High
-    - Actors/Roles: Providers
-  - **FR-02:** Vehicle Search
-    - Description: Users can search for available vehicles based on location and filters.
-    - Priority: High
-    - Actors/Roles: Users
-
-
-### Description of the domain concepts (domain model)
-
-{
-Description of the domain concepts in the form of one or more DDD models and textual explanation (_Lab Assignment 2, Task 2.2; Lab Assignment 3; Lab Assignment 4_)
-}
-
-Domain Model:
-- Explanation of key entities like User, Provider, Vehicle, Booking, and Payment.
-- UML diagrams for relationships between entities.
-
-DDD Models:
-- Bounded contexts for user management, vehicle management, and booking/payment.
+| Unique Identifier | Name                      | Description                                                                 | Priority | Actors/Roles |
+|-------------------|---------------------------|-----------------------------------------------------------------------------|----------|--------------|
+| FR-01             | Vehicle Registration      | Providers can register vehicles for rental on the platform.                | High     | Providers    |
+| FR-02             | Vehicle Management        | Providers can view, edit, and delete their registered vehicles.            | High     | Providers    |
+| FR-03             | Define Vehicle Details    | Providers can define vehicle types, pricing, and restrictions.             | Medium   | Providers    |
+| FR-04             | Fleet Monitoring          | Providers can monitor fleet status including location and availability.    | High     | Providers    |
+| FR-05             | Vehicle Search            | Users can search for available vehicles based on location and filters.     | High     | Users        |
+| FR-06             | Booking Management        | Users can book vehicles and terminate vehicle usage.                        | High     | Users        |
+| FR-07             | Payment & Rating          | Users can make payments for vehicle usage and leave ratings.               | High     | Users        |
+| FR-08             | Booking History           | Users can view their past booking history.                                 | Medium   | Users        |
 
 ## Architecture design
 
