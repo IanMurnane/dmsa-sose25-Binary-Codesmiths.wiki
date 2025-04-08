@@ -29,6 +29,10 @@ Description of the application functions you have implemented with reference to 
 | FR-06             | Booking Management        | Users can book vehicles and terminate vehicle usage.                        | High     | Users        |
 | FR-07             | Payment & Rating          | Users can make payments for vehicle usage and leave ratings.               | High     | Users        |
 | FR-08             | Booking History           | Users can view their past booking history.                                 | Medium   | Users        |
+| FR-09             | Account Management        | Users and Providers can register and manage their accounts on the platform.| High     | Users, Providers| | FR-10             | Location Detection        | The platform can detect and use a user's current location for searches.    | High     | Users        |
+| FR-11             | Advanced Search Filtering | Users can filter vehicles by restrictions like age limit, distance, etc.   | Medium   | Users        |
+| FR-12             | Billing Models            | Providers can define billing models like per hour or per kilometer.        | Medium   | Providers    |
+| FR-13             | Feedback System           | Users can rate both vehicles and providers after usage.                    | Medium   | Users        |
 
 ## Architecture design
 
