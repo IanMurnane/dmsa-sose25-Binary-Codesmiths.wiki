@@ -41,7 +41,7 @@ Description of the application functions you have implemented with reference to 
 Describe the design of your architecture here, e.g. using UML models (class diagrams of the domain concepts, component diagrams of the microservice artifacts, deployment diagrams, etc.) and textual explanations.
 }
 Class diagram: 
-
+![class_diagram](https://github.com/IanMurnane/dmsa-sose25-Binary-Codesmiths/blob/main/Documentation/Images/class%20diagram.png)
 
 Microservice Architecture:
 - Overview of services: User Service, Provider Service, Vehicle Service, Booking Service, Payment Service.
