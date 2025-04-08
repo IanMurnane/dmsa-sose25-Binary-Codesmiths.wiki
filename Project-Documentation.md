@@ -2,7 +2,7 @@
 The following template provides you with a structure for documenting the architecture of your application scenario. Texts in curly brackets must be replaced by suitable content. 
 }
 
-# {Title of your application scenario}
+# Instant Mobility
 
 ## Summary
 { 
