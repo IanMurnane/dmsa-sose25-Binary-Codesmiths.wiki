@@ -92,14 +92,17 @@ Making payments and leaving reviews.
 
 API Documentation
 
-Endpoints:
-users: User account management.
-/providers: Provider account and vehicle management.
-/vehicles: Vehicle search and filtering.
-/bookings: Booking and termination.
-/payments: Payment processing.
-Sample Requests and Responses:
-Example JSON payloads for each endpoint.
+| **Endpoint**              | **Method** | **Description**                          | **Sample Request**                                           | **Sample Response**                                           |
+|---------------------------|------------|------------------------------------------|-------------------------------------------------------------|---------------------------------------------------------------|
+| **/users**                 | GET        | Retrieve user details                    | `GET /users/1`                                               | `{ "id": 1, "name": "John Doe", "email": "john.doe@example.com" }` |
+|                           | POST       | Create a new user                        | `{ "name": "Jane Smith", "email": "jane.smith@example.com" }` | `{ "id": 2, "name": "Jane Smith", "email": "jane.smith@example.com" }` |
+| **/providers**             | GET        | Retrieve provider details                | `GET /providers/3`                                           | `{ "id": 3, "name": "Provider Inc.", "email": "provider@example.com" }` |
+|                           | POST       | Register a new provider                  | `{ "name": "Provider Inc.", "email": "provider@example.com" }` | `{ "id": 3, "name": "Provider Inc.", "email": "provider@example.com" }` |
+| **/vehicles**              | GET        | Search for vehicles                      | `GET /vehicles?location=Berlin&vehicle_type=e-scooter`       | `[ { "id": 1, "vehicle_type": "e-scooter", "location": "Berlin" } ]` |
+| **/bookings**              | POST       | Create a new booking                     | `{ "user_id": 1, "vehicle_id": 1, "start_time": "2025-04-08T10:00:00" }` | `{ "id": 1, "status": "completed", "start_time": "2025-04-08T10:00:00" }` |
+|                           | DELETE     | Terminate a booking                      | `DELETE /bookings/1`                                          | `{ "message": "Booking with ID 1 has been terminated." }`     |
+| **/payments**              | POST       | Process a payment                        | `{ "booking_id": 1, "user_id": 1, "amount": 2.50, "payment_method": "credit_card" }` | `{ "id": 1, "amount": 2.50, "payment_method": "credit_card" }` |
+|                           | GET        | Retrieve payment details                 | `GET /payments/1`                                             | `{ "id": 1, "amount": 2.50, "payment_method": "credit_card" }` |
 
 Database Design
 
