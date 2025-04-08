@@ -83,12 +83,46 @@ Solution Architecture:
 --------------------------------------------------------------------------------
 User Guide
 
-For Providers:
-Steps to register and manage vehicles.
-Monitoring fleet status.
-For Users:
-Searching and booking vehicles.
-Making payments and leaving reviews.
+## **For Providers**
+
+### 1. Register and Manage Vehicles
+- **Step 1**: Log in to the platform using your provider account.
+- **Step 2**: Navigate to the "Vehicles" section.
+- **Step 3**: Click "Register Vehicle" to add a new vehicle.
+  - Fill in the vehicle details: type (e.g., e-scooter, bicycle), model, price, and billing model.
+- **Step 4**: You can edit or delete a vehicle by selecting it from your vehicle list and making the necessary changes.
+- **Step 5**: Repeat the process to register multiple vehicles.
+
+### 2. Monitor Fleet Status
+- **Step 1**: Go to the "Fleet Status" section.
+- **Step 2**: View your vehicle list, including their locations and current availability (whether they are booked or vacant).
+- **Step 3**: Get real-time updates on vehicle status, including location tracking and current bookings.
+
+---
+
+## **For Users**
+
+### 1. Searching for Vehicles
+- **Step 1**: Open the app and allow location access to see nearby vehicles.
+- **Step 2**: Use the search filters to narrow down available vehicles based on type (e.g., e-scooter, bicycle) and other restrictions (e.g., age limit, number of passengers).
+- **Step 3**: Browse through the list of available vehicles, and select one that suits your needs.
+
+### 2. Booking a Vehicle
+- **Step 1**: Once you find the desired vehicle, click "Book Now."
+- **Step 2**: Confirm your booking details (e.g., rental duration, price).
+- **Step 3**: Proceed with the booking and receive a confirmation.
+
+### 3. Making Payments
+- **Step 1**: After the vehicle usage is complete, proceed to the "Payments" section.
+- **Step 2**: Select your payment method (e.g., credit card, PayPal).
+- **Step 3**: Review the payment details and confirm the transaction.
+- **Step 4**: You will receive a payment receipt after successful processing.
+
+### 4. Leaving Reviews
+- **Step 1**: Once your booking is completed, go to your booking history.
+- **Step 2**: Select the vehicle or provider you want to rate.
+- **Step 3**: Provide a rating (1-5 stars) and add a comment about your experience.
+- **Step 4**: Submit the review.
 
 API Documentation
 
