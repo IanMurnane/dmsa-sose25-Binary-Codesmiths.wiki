@@ -15,10 +15,6 @@ Key Features:
 
 ### Functional requirements
 
-{
-Description of the application functions you have implemented with reference to the task of the scenario (_Lab Assignment 2, Task 2.1_)
-}
-
 | Unique Identifier | Name                      | Description                                                                                             | Priority | Actors/Roles     |
 |-------------------|---------------------------|---------------------------------------------------------------------------------------------------------|----------|------------------|
 | FR-01             | Vehicle Registration      | Providers can register vehicles for rental on the platform.                                             | High     | Providers        |
@@ -37,23 +33,25 @@ Description of the application functions you have implemented with reference to 
 
 ## Architecture design
 
-{
-Describe the design of your architecture here, e.g. using UML models (class diagrams of the domain concepts, component diagrams of the microservice artifacts, deployment diagrams, etc.) and textual explanations.
-}
-Class diagram: 
+### Class diagram: 
+
 ![class_diagram](https://github.com/IanMurnane/dmsa-sose25-Binary-Codesmiths/blob/main/Documentation/Images/class%20diagram.png)
 
-Microservice Architecture:
+### Microservice Architecture:
+
 - Overview of services: User Service, Provider Service, Vehicle Service, Booking Service, Payment Service.
 - Component diagrams for service interactions.
 
-Deployment Diagram:
+### Deployment Diagram:
+
 - Cloud-based deployment with load balancers, databases, and service instances.
 
-Technology Stack:
+### Technology Stack:
+
 - Java/Kotlin with Spring Framework.
 - PostgreSQL for the sample database.
 - REST APIs for communication.
+
 
 ## Implementation
 
@@ -81,7 +79,6 @@ Solution Architecture:
 - Example workflows for booking and payment.
 
 --------------------------------------------------------------------------------
-User Guide
 
 ## **For Providers**
 
@@ -124,7 +121,9 @@ User Guide
 - **Step 3**: Provide a rating (1-5 stars) and add a comment about your experience.
 - **Step 4**: Submit the review.
 
-API Documentation
+
+## API Documentation
+
 
 | **Endpoint**              | **Method** | **Description**                          | **Sample Request**                                           | **Sample Response**                                           |
 |---------------------------|------------|------------------------------------------|-------------------------------------------------------------|---------------------------------------------------------------|
@@ -138,13 +137,13 @@ API Documentation
 | **/payments**              | POST       | Process a payment                        | `{ "booking_id": 1, "user_id": 1, "amount": 2.50, "payment_method": "credit_card" }` | `{ "id": 1, "amount": 2.50, "payment_method": "credit_card" }` |
 |                           | GET        | Retrieve payment details                 | `GET /payments/1`                                             | `{ "id": 1, "amount": 2.50, "payment_method": "credit_card" }` |
 
-Database Design
+## Database Design
 
-ER Diagram:
+### ER Diagram:
 
 ![](https://github.com/IanMurnane/dmsa-sose25-Binary-Codesmiths/blob/main/Documentation/Images/Database-ER-Diagram.png?raw=true)
 
-Sample Data:
+## Sample Data:
 
 ### Users
 
@@ -186,6 +185,9 @@ Sample Data:
 | 1   | 1       | 1          | 5      | Great experience with the e-scooter!         | 2025-04-08 10:00:00 |
 | 2   | 2       | 3          | 4      | Tesla was good, but the ride could be smoother. | 2025-04-08 11:00:00 |
 | 3   | 1       | 2          | 3      | The e-bike was okay, but it had some issues with the brakes. | 2025-04-08 13:00:00 |
+
+
+------------------------------------------------------------------------------------------
 
 Deployment:
 
