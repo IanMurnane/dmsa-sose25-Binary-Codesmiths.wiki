@@ -31,6 +31,11 @@ Key Features:
 | FR-12             | Billing Models            | Providers can define the billing model for each vehicle (e.g., per hour, per kilometer).                | Medium   | Providers        |
 | FR-13             | Feedback System           | Users can rate vehicles and providers after usage.                                                      | Medium   | Users            |
 
+### Bounded Contexts
+
+### Context Mapping
+
+
 ## Architecture design
 
 ### Class diagram: 
