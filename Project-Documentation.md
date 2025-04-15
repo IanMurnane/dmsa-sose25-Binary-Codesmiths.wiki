@@ -32,11 +32,11 @@ Key Features:
 | FR-13             | Feedback System           | Users can rate vehicles and providers after usage.                                                      | Medium   | Users            |
 
 ### Bounded Contexts
-1. **User Context** [Domain concepts: user, booking history, feedback, rating]
-2. **Provider Context** [Domain concepts: ]
-3. **Vehicle Context** [Domain concepts: vehicle information, availability]
-4. **Booking Context** [Domain concepts: booking details, start and end date]
-5. **Payment Context** [Domain concepts: type, status]
+1. **User Management** [Domain concepts: user, booking history, feedback, rating]
+2. **Vehicle Management** [Domain concepts: ]
+3. **Bookings** [Domain concepts: vehicle information, availability]
+4. **Payment** [Domain concepts: booking details, start and end date]
+5. **Reviews** [Domain concepts: type, status]
 
 ### Context Mapping
 
