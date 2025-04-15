@@ -32,6 +32,11 @@ Key Features:
 | FR-13             | Feedback System           | Users can rate vehicles and providers after usage.                                                      | Medium   | Users            |
 
 ### Bounded Contexts
+1. User Context
+2. Provider Context
+3. Vehicle Context
+4. Booking Context
+5. Payment Context
 
 ### Context Mapping
 
