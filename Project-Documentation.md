@@ -40,6 +40,7 @@ Key Features:
 
 ### Context Mapping
 
+![context_map](https://github.com/IanMurnane/dmsa-sose25-Binary-Codesmiths/blob/main/Documentation/Images/context_mapping.png)
 
 ## Architecture design
 
