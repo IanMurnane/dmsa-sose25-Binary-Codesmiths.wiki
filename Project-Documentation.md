@@ -81,6 +81,9 @@ Domain Concepts:
 * Vehicle Feedback
 * Provider Feedback
 
+### Event Storming, Domain Storytelling
+
+![Domain Storytelling](https://github.com/IanMurnane/dmsa-sose25-Binary-Codesmiths/blob/main/Documentation/Images/lab4-task2.jpg?raw=true)
 
 ### Context Mapping
 
