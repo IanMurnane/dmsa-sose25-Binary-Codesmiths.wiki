@@ -32,11 +32,55 @@ Key Features:
 | FR-13             | Feedback System           | Users can rate vehicles and providers after usage.                                                      | Medium   | Users            |
 
 ### Bounded Contexts
-1. **User Management** [Domain concepts: user, booking history, feedback, rating]
-2. **Vehicle Management** [Domain concepts: ]
-3. **Bookings** [Domain concepts: vehicle information, availability]
-4. **Payment** [Domain concepts: booking details, start and end date]
-5. **Reviews** [Domain concepts: type, status]
+1. User Management Context
+Handles authentication, registration, and account details for both users and providers.
+
+Domain Concepts:
+* User Account
+* Provider Account
+* Authentication
+* Profile (including age, name, contact info)
+
+2. Vehicle Management Context
+Responsible for providers managing their vehicle fleet.
+
+Domain Concepts:
+* Vehicle (e-scooter, bike, e-car, etc.)
+* Vehicle Type
+* Vehicle Status (booked, available, location)
+* Vehicle Restrictions (age, max distance/time)
+* Vehicle Pricing Model (per hour, per km)
+* CRUD operations on vehicles
+
+3. Booking Context
+Handles searching for vehicles, filtering, booking, and terminating use.
+
+Domain Concepts:
+* Booking
+* Booking Status
+* Search (by location, filters)
+* Vehicle Availability
+* Booking Rules (restrictions validation)
+* Booking History
+
+4. Payment Context
+Handles billing and payment processing after a booking.
+
+Domain Concepts:
+* Payment
+* Invoice
+* Billing Model (per hour/km)
+* Transaction History
+
+5. Rating & Feedback Context
+Allows users to provide feedback about vehicles and providers.
+
+Domain Concepts:
+* Rating
+* Review
+* Vehicle Feedback
+* Provider Feedback
+
 
 ### Context Mapping
 
