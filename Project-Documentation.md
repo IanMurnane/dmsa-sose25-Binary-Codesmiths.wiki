@@ -64,24 +64,17 @@ Domain Concepts:
 * Booking History
 
 ### 4. Payment Context: 
-**Domain Concepts:** Payment, Invoice, Billing Model, Transaction History.
 
--- **Entities**: 
-a) Payment: Represents a payment with a unique id. Attributes: booking_id, user_id, amount, payment_method, payment_time. Operations: process(), > refund(). Stereotype: <<Entity>>, <<DefinesIdentity>> on id.
-b) Invoice: Represents an invoice tied to a payment. Attributes: invoice_id, payment_id, details, issued_at. Stereotype: <<Entity>>.
+* **Entities**: Payment (unique id).
+* **Value Objects**: BillingModel (immutable rate/unit, tied to payment).
+* **Aggregates**: Payment (root) with BillingModel (part).
+* **Services**: PaymentProcessingService (processes payments).
+* **Repositories**: PaymentRepository (persists payments).
+* **No Factories**: Payment creation is straightforward via the service.
 
--- **Value Objects**:
-BillingModel: Immutable billing details (rate, unit like per_hour/per_km). Stereotype: <<ValueObject>>.
+_**Payment Context UML class diagram**_
 
--- **Aggregates**:
-Payment Aggregate: Root is Payment, includes BillingModel. Invoice is a separate entity but associated. Stereotypes: <<AggregateRoot>> on Payment, <<AggregatePart>> on BillingModel.
-
--- **Services**:
-PaymentProcessingService: Processes payments and generates invoices. Operations: processPayment(), generateInvoice(). Stereotype: <<Service>>.
-
--- **Repositories**:
-PaymentRepository: Manages Payment and Invoice persistence. Operations: findByBookingId(), save(). Stereotype: <<Repository>>.
-
+![Payment_Context](https://github.com/IanMurnane/dmsa-sose25-Binary-Codesmiths/blob/main/Documentation/Images/paymentContext.png)
 
 ### 5. Rating & Feedback Context:
 Allows users to provide feedback about vehicles and providers.
