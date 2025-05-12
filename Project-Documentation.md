@@ -40,7 +40,7 @@ Domain Concepts:
 * Authentication
 * Reset Password
 
-Tactical Design for UserMicroservice:
+##### Tactical Design for UserMicroservice:
 ![UserMicroservice_TacticalDesign](https://github.com/user-attachments/assets/1df2f687-374f-43ff-8c95-a75583a48d5d)
 
 ### 2. Vehicle Management Context:
