@@ -54,6 +54,8 @@ Domain Concepts:
 * Vehicle Pricing Model (per hour, per km)
 * CRUD operations on vehicles
 
+![](https://github.com/IanMurnane/dmsa-sose25-Binary-Codesmiths/blob/main/Documentation/Images/vehicleManagement-class-diagram-plantuml.png?raw=true)
+
 ### 3. Booking Context: 
 Handles searching for vehicles, filtering, booking, and terminating use.
 
