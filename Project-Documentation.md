@@ -36,10 +36,12 @@ Key Features:
 Handles authentication, registration, and account details for both users and providers.
 
 Domain Concepts:
-* User Account
-* Provider Account
+* Users Account Management
 * Authentication
-* Profile (including age, name, contact info)
+* Reset Password
+
+Tactical Design for UserMicroservice:
+![UserMicroservice_TacticalDesign](https://github.com/user-attachments/assets/1df2f687-374f-43ff-8c95-a75583a48d5d)
 
 ### 2. Vehicle Management Context:
 Responsible for providers managing their vehicle fleet.
