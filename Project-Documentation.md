@@ -67,6 +67,10 @@ Domain Concepts:
 * Booking Rules (restrictions validation)
 * Booking History
 
+## 📄 Booking Microservice UML Design
+
+![Booking UML Diagram](https://github.com/anjk07/dmsa-sose25-Binary-Codesmiths/blob/main/Documentation/Images/BookingUML.png?raw=true)
+
 ### 4. Payment Context: 
 
 * **Entities**: Payment (unique id).
