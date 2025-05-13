@@ -97,6 +97,9 @@ Domain Concepts:
 
 ![Domain Storytelling](https://github.com/IanMurnane/dmsa-sose25-Binary-Codesmiths/blob/main/Documentation/Images/lab4-task2.jpg?raw=true)
 
+![Rating](https://github.com/user-attachments/assets/2baebf32-32da-4040-a3ef-04b8b8aadb90)
+
+
 ### Context Mapping
 
 ![context_map](https://github.com/IanMurnane/dmsa-sose25-Binary-Codesmiths/blob/main/Documentation/Images/context_mapping.png)
