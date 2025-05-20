@@ -85,7 +85,7 @@ _**Payment Context UML class diagram**_
 ![Payment_Context](https://github.com/IanMurnane/dmsa-sose25-Binary-Codesmiths/blob/main/Documentation/Images/paymentContext.png)
 
 ### 5. Rating & Feedback Context:
-Allows users to provide feedback about vehicles and providers.
+Allows users to provide feedback about bookings.
 
 Domain Concepts:
 * Rating
