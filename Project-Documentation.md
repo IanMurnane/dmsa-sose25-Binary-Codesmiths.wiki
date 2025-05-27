@@ -114,7 +114,149 @@ Domain Concepts:
 - View bookings made for provider’s vehicles
 
 ### Customer Feedback
-- View customer feedback related to provider’s vehicles or service  
+- View customer feedback related to provider’s vehicles or service
+
+## API Endpoints for MVP Use Cases
+
+### User Management
+
+Handles registration and profile updates for both customers and providers.
+
+#### POST /auth/register
+Registers a new user (customer or provider).
+- Body:  
+  ```json
+  {
+    "email": "string",
+    "password": "string",
+    "name": "string",
+    "role": "customer" | "provider"
+  }
+  ```
+
+#### POST /auth/login
+Logs in a user.
+- Body:  
+  ```json
+  {
+    "email": "string",
+    "password": "string"
+  }
+  ```
+
+#### PUT /users/{userId}
+Updates the current user's profile.
+- Body:  
+  ```json
+  {
+    "name": "string (optional)",
+    "email": "string (optional)",
+    "password": "string (optional)"
+  }
+  ```
+
+---
+
+### Vehicle Management
+
+Covers provider fleet management and customer vehicle discovery.
+
+#### POST /vehicles
+Adds a new vehicle to the provider’s fleet.
+- Body:  
+  ```json
+  {
+    "type": "string",
+    "location": "string",
+    "pricePerHour": number,
+    "available": true
+  }
+  ```
+
+#### PUT /vehicles/{vehicleId}
+Updates vehicle details.
+- Body:  
+  ```json
+  {
+    "type": "string (optional)",
+    "pricePerHour": number (optional),
+    "available": true | false
+  }
+  ```
+
+#### GET /vehicles
+Searches for vehicles by optional filters.
+- Query Parameters:
+  - `location` (optional)
+  - `type` (optional)
+  - `available` (optional)
+- Returns: List of matching vehicles
+
+#### GET /vehicles/{vehicleId}
+Returns detailed information about a specific vehicle.
+
+---
+
+### Booking
+
+Covers customer booking lifecycle and provider booking visibility.
+
+#### POST /bookings
+Creates a new booking for a vehicle.
+- Body:  
+  ```json
+  {
+    "vehicleId": "string",
+    "durationMinutes": number
+  }
+  ```
+
+#### PUT /bookings/{bookingId}/end
+Ends a booking.
+
+#### GET /bookings
+Lists bookings for the current user or provider.
+- Query Parameters (optional):
+  - `asProvider=true` to get provider-related bookings
+
+---
+
+### Payment
+
+Handles pre-payment before a booking.
+
+#### POST /payments
+Processes a pre-payment for a booking.
+- Body:  
+  ```json
+  {
+    "bookingId": "string",
+    "amount": number
+  }
+  ```
+
+---
+
+### Rating / Feedback
+
+Allows customers to submit feedback and providers to view it.
+
+#### POST /feedback
+Submits feedback for a completed booking.
+- Body:  
+  ```json
+  {
+    "bookingId": "string",
+    "rating": number,
+    "comment": "string"
+  }
+  ```
+
+#### GET /feedback
+Gets feedback related to the provider’s vehicles or service.
+- Query Parameters:
+  - `providerId=<id>` (optional)
+- Returns: List of feedback entries
 
 ## Booking Microservice UML Design
 
