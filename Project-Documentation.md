@@ -143,6 +143,13 @@ Logs in a user.
     "password": "string"
   }
   ```
+- Returns:
+  ```json
+  {
+    "userId": "string",
+    "role": "customer" | "provider"
+  }
+  ```
 
 #### GET /users/{userId}
 Retrieves user profile information.
