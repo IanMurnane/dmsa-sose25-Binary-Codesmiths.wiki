@@ -234,17 +234,16 @@ Creates a new booking for a vehicle.
   ```json
   {
     "vehicleId": "string",
-    "durationMinutes": number
+    "durationMinutes": number,
+    "active": true
   }
   ```
 
-#### PUT /bookings/{bookingId}/end
-Ends a booking.
+#### GET /bookings/{userId}
+Lists bookings for a given user or provider.
 
-#### GET /bookings
-Lists bookings for the current user or provider.
-- Query Parameters (optional):
-  - `asProvider=true` to get provider-related bookings
+#### PUT /bookings/{bookingId}/end
+Ends a booking. (sets active to false)
 
 ---
 
