@@ -245,6 +245,9 @@ Lists bookings for a given user or provider.
 #### PUT /bookings/{bookingId}/end
 Ends a booking. (sets active to false)
 
+#### DELETE /bookings/{bookingId}
+Cancels or removes a booking.
+
 ---
 
 ### Payment
