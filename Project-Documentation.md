@@ -261,6 +261,13 @@ Processes a pre-payment for a booking.
     "amount": number
   }
   ```
+- Returns:
+  ```json
+  {
+    "paymentId": "string",
+    "status": "success"
+  }
+  ```
 
 ---
 
