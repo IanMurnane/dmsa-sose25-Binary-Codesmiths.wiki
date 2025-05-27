@@ -91,9 +91,7 @@ Domain Concepts:
 - Process payment securely through integrated gateway  
 
 ### Feedback
-- Submit feedback for a completed booking  
-- Report issues or problems with the vehicle  
-- Provide a rating for the vehicle or overall experience
+- Submit feedback for provider and individual vehicle
 
 ## Provider Use Case Scenarios
 
@@ -108,7 +106,9 @@ Domain Concepts:
   - Vehicle type (e-scooter, bicycle, e-bike, e-car)
   - Vehicle ID
   - Pricing
+  - Billing model (per hour, per kilometer)
   - Availability
+  - Restrictions (maximum permitted driving time, maximum permitted number of kilometers within a booking, age restriction, maximum number of persons)
 
 ### Booking Management
 - View bookings made for provider’s vehicles
