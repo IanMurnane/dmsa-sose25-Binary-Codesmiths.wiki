@@ -78,7 +78,7 @@ Domain Concepts:
 - Search for available vehicles by:
   - Location
   - Vehicle type
-  - Availability (date/time)
+  - Availability
 - View detailed information about individual vehicles  
 
 ### Booking
@@ -94,6 +94,27 @@ Domain Concepts:
 - Submit feedback for a completed booking  
 - Report issues or problems with the vehicle  
 - Provide a rating for the vehicle or overall experience
+
+## Provider Use Case Scenarios
+
+### Account Management
+- Register as a provider  
+- Log in to the system  
+- Manage and update provider profile information  
+
+### Fleet Management
+- Create, read, update, and delete vehicles in the provider’s fleet  
+- Update vehicle properties:
+  - Vehicle type
+  - Vehicle ID
+  - Pricing
+  - Availability
+
+### Booking Management
+- View bookings made for provider’s vehicles
+
+### Customer Feedback
+- View customer feedback related to provider’s vehicles or service  
 
 ## Booking Microservice UML Design
 
