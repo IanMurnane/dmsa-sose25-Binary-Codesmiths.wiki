@@ -179,10 +179,18 @@ Adds a new vehicle to the provider’s fleet.
 - Body:  
   ```json
   {
-    "type": "string",
+    "type": "e-scooter" | "bicycle" | "e-bike" | "e-car",
+    "vendorVehicleId": "string",
     "location": "string",
-    "pricePerHour": number,
-    "available": true
+    "price": number,
+    "billingModel": "per_hour" | "per_kilometer",
+    "available": true,
+    "restrictions": {
+      "maxDrivingTimeMinutes": number,
+      "maxKilometers": number,
+      "ageRestriction": number,
+      "maxPersons": number
+    }
   }
   ```
 
@@ -191,22 +199,28 @@ Updates vehicle details.
 - Body:  
   ```json
   {
-    "type": "string (optional)",
-    "pricePerHour": number (optional),
-    "available": true | false
+    "type": "e-scooter" | "bicycle" | "e-bike" | "e-car" (optional),
+    "vendorVehicleId": "string" (optional),
+    "price": number (optional),
+    "billingModel": "per_hour" | "per_kilometer" (optional),
+    "available": true | false (optional),
+    "restrictions": {
+      "maxDrivingTimeMinutes": number (optional),
+      "maxKilometers": number (optional),
+      "ageRestriction": number (optional),
+      "maxPersons": number (optional)
+    }
   }
   ```
 
 #### GET /vehicles
-Searches for vehicles by optional filters.
-- Query Parameters:
-  - `location` (optional)
-  - `type` (optional)
-  - `available` (optional)
-- Returns: List of matching vehicles
+Returns all vehicle data. The front-end will provide sort and search functionality.
 
 #### GET /vehicles/{vehicleId}
 Returns detailed information about a specific vehicle.
+
+#### DELETE /vehicles/{vehicleId}
+Deletes a vehicle from the provider's fleet.
 
 ---
 
