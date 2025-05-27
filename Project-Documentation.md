@@ -286,16 +286,18 @@ Submits feedback for a completed booking.
   ```json
   {
     "bookingId": "string",
+    "customerId": "string",
+    "vendorId": "string",
+    "vehicleId": "string",
     "rating": number,
     "comment": "string"
   }
   ```
 
-#### GET /feedback
+#### GET /feedback/vendorId
 Gets feedback related to the provider’s vehicles or service.
-- Query Parameters:
-  - `providerId=<id>` (optional)
-- Returns: List of feedback entries
+
+---
 
 ## Booking Microservice UML Design
 
