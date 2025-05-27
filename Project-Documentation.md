@@ -144,6 +144,9 @@ Logs in a user.
   }
   ```
 
+#### GET /users/{userId}
+Retrieves user profile information.
+
 #### PUT /users/{userId}
 Updates the current user's profile.
 - Body:  
@@ -154,6 +157,9 @@ Updates the current user's profile.
     "password": "string (optional)"
   }
   ```
+
+#### DELETE /users/{userId}
+Deletes a user account.
 
 ---
 
