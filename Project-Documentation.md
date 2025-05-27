@@ -269,6 +269,9 @@ Processes a pre-payment for a booking.
   }
   ```
 
+#### GET /payments/{bookingId}
+Returns the status and details of a specific payment.
+
 ---
 
 ### Rating / Feedback
