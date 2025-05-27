@@ -67,7 +67,35 @@ Domain Concepts:
 * Booking Rules (restrictions validation)
 * Booking History
 
-## 📄 Booking Microservice UML Design
+## Customer Use Case Scenarios
+
+### Account Management
+- Register a new account  
+- Log in to the system  
+- Manage and update user profile information  
+
+### Vehicle Discovery
+- Search for available vehicles by:
+  - Location
+  - Vehicle type
+  - Availability (date/time)
+- View detailed information about individual vehicles  
+
+### Booking
+- Book a vehicle for a selected time period  
+- End a booking (e.g., return vehicle or mark as completed)  
+- View booking history and past trips  
+
+### Payment
+- Pre-pay for a selected booking duration (e.g., 5 minutes, 30 minutes, 1 hour)  
+- Process payment securely through integrated gateway  
+
+### Feedback
+- Submit feedback for a completed booking  
+- Report issues or problems with the vehicle  
+- Provide a rating for the vehicle or overall experience
+
+## Booking Microservice UML Design
 
 ![Booking UML Diagram](https://github.com/anjk07/dmsa-sose25-Binary-Codesmiths/blob/main/Documentation/Images/BookingUML.png?raw=true)
 
