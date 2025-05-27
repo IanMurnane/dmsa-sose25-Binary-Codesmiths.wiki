@@ -105,7 +105,7 @@ Domain Concepts:
 ### Fleet Management
 - Create, read, update, and delete vehicles in the provider’s fleet  
 - Update vehicle properties:
-  - Vehicle type
+  - Vehicle type (e-scooter, bicycle, e-bike, e-car)
   - Vehicle ID
   - Pricing
   - Availability
