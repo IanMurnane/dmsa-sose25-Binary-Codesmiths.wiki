@@ -67,6 +67,44 @@ Domain Concepts:
 * Booking Rules (restrictions validation)
 * Booking History
 
+#### Booking Microservice UML Design
+
+![Booking UML Diagram](https://github.com/anjk07/dmsa-sose25-Binary-Codesmiths/blob/main/Documentation/Images/BookingUML.png?raw=true)
+
+
+### 4. Payment Context: 
+
+* **Entities**: Payment (unique id).
+* **Value Objects**: BillingModel (immutable rate/unit, tied to payment).
+* **Aggregates**: Payment (root) with BillingModel (part).
+* **Services**: PaymentProcessingService (processes payments).
+* **Repositories**: PaymentRepository (persists payments).
+* **No Factories**: Payment creation is straightforward via the service.
+
+_**Payment Context UML class diagram**_
+
+![Payment_Context](https://github.com/IanMurnane/dmsa-sose25-Binary-Codesmiths/blob/main/Documentation/Images/paymentContext.png)
+
+### 5. Rating & Feedback Context:
+Allows users to provide feedback about bookings.
+
+Domain Concepts:
+* Rating
+* Review
+* Vehicle Feedback
+* Provider Feedback
+
+### Tactical Design:
+![Rating](https://github.com/user-attachments/assets/2baebf32-32da-4040-a3ef-04b8b8aadb90)
+
+### Event Storming, Domain Storytelling
+
+![Domain Storytelling](https://github.com/IanMurnane/dmsa-sose25-Binary-Codesmiths/blob/main/Documentation/Images/lab4-task2.jpg?raw=true)
+
+### Context Mapping
+
+![context_map](https://github.com/IanMurnane/dmsa-sose25-Binary-Codesmiths/blob/main/Documentation/Images/context_mapping.png)
+
 ## Customer Use Case Scenarios
 
 ### Account Management
@@ -298,43 +336,6 @@ Submits feedback for a completed booking.
 Gets feedback related to the provider’s vehicles or service.
 
 ---
-
-## Booking Microservice UML Design
-
-![Booking UML Diagram](https://github.com/anjk07/dmsa-sose25-Binary-Codesmiths/blob/main/Documentation/Images/BookingUML.png?raw=true)
-
-### 4. Payment Context: 
-
-* **Entities**: Payment (unique id).
-* **Value Objects**: BillingModel (immutable rate/unit, tied to payment).
-* **Aggregates**: Payment (root) with BillingModel (part).
-* **Services**: PaymentProcessingService (processes payments).
-* **Repositories**: PaymentRepository (persists payments).
-* **No Factories**: Payment creation is straightforward via the service.
-
-_**Payment Context UML class diagram**_
-
-![Payment_Context](https://github.com/IanMurnane/dmsa-sose25-Binary-Codesmiths/blob/main/Documentation/Images/paymentContext.png)
-
-### 5. Rating & Feedback Context:
-Allows users to provide feedback about bookings.
-
-Domain Concepts:
-* Rating
-* Review
-* Vehicle Feedback
-* Provider Feedback
-
-### Tactical Design:
-![Rating](https://github.com/user-attachments/assets/2baebf32-32da-4040-a3ef-04b8b8aadb90)
-
-### Event Storming, Domain Storytelling
-
-![Domain Storytelling](https://github.com/IanMurnane/dmsa-sose25-Binary-Codesmiths/blob/main/Documentation/Images/lab4-task2.jpg?raw=true)
-
-### Context Mapping
-
-![context_map](https://github.com/IanMurnane/dmsa-sose25-Binary-Codesmiths/blob/main/Documentation/Images/context_mapping.png)
 
 ## Architecture design
 
