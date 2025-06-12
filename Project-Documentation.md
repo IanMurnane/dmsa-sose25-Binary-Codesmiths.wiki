@@ -363,26 +363,30 @@ Gets feedback related to the provider’s vehicles or service.
 
 ### Technologies
 
-{
-List the technologies you used to implement your architecture design, briefly describe the general purpose of each technology and why you chose that technology in light of your architecture design.
-}
-
-Technologies:
-- Spring Framework: For building microservices.
-- PostgreSQL: For managing the sample database.
-- Docker: For containerization.
-- Swagger/OpenAPI: For API documentation.
-
+- **Spring Boot** – For building REST-based microservices efficiently with embedded Tomcat.
+- **Spring MVC** – Used to expose RESTful endpoints and handle request routing.
+- **Spring Cloud Eureka** – Service discovery allowing microservices to dynamically register and discover each other.
+- **Spring Cloud Config** – Centralized configuration management for all microservices from a single remote Git repository.
+- **PostgreSQL** – Each microservice uses its own PostgreSQL database schema to maintain data independence.
+- **Postman** – Used for manual testing of REST APIs across all services during development.
 
 ### Solution architecture
 
-{
-Describe the solution architecture of your application here, i.e. how you implemented your architecture design with which of the technologies used.
-}
+Each bounded context has been implemented as an independent Spring Boot microservice. The services register themselves with **Eureka**, which acts as a centralized service discovery server. 
 
-Solution Architecture:
-- Explanation of how services interact to fulfill requirements.
-- Example workflows for booking and payment.
+Microservices interact via **synchronous REST calls**. At this stage, direct integration between services is limited; mocked data is used where cross-service calls are planned.
+
+A **Spring Cloud Config Server** is used to serve configuration properties (e.g., database URLs, ports, service names) from a centralized Git repository.
+
+Example microservices:
+- **UserService** – handles login and registration.
+- **BookingService** – manages vehicle booking.
+- **PaymentService** – handles payments related to bookings.
+- **VehicleService** – registers and lists vehicles from providers.
+- **FeedbackService** – enables rating of vehicles and providers.
+
+Each service exposes its API via Spring MVC. Basic frontend forms or interfaces have been provided to test functionality, as required.
+
 
 --------------------------------------------------------------------------------
 
