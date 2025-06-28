@@ -103,7 +103,7 @@ Domain Concepts:
 
 ### Context Mapping
 
-![ContextMapUpdated](https://github.com/user-attachments/assets/b3a910fb-9614-4711-ab26-7d57afdc5332)
+![ContextMapUpdated](https://github.com/user-attachments/assets/d955dbe7-e6f7-4dad-a3fb-aeb6c9b3ec3e)
 
 ## Customer Use Case Scenarios
 
