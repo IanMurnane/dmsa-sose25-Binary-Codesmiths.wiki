@@ -339,7 +339,7 @@ Gets feedback related to the provider’s vehicles or service.
 
 ## Architecture design
 
-### Class diagram: 
+### UML diagram: 
 
 ![Untitled design](https://github.com/user-attachments/assets/53b4598a-c800-4338-a177-5eccfcdf3f88)
 
