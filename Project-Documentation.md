@@ -103,7 +103,7 @@ Domain Concepts:
 
 ### Context Mapping
 
-![context_map](https://github.com/IanMurnane/dmsa-sose25-Binary-Codesmiths/blob/main/Documentation/Images/context_mapping.png)
+![ContextMapUpdated](https://github.com/user-attachments/assets/a5d775b7-cc80-477c-9699-03b29d42c571)
 
 ## Customer Use Case Scenarios
 
