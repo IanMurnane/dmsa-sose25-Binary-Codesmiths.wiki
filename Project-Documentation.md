@@ -457,11 +457,11 @@ Each service exposes its API via Spring MVC. Basic frontend forms or interfaces 
 
 ### Users
 
-| id  | name         | email                   | password_hash      | role     | created_at        | updated_at        |
-|-----|--------------|-------------------------|--------------------|----------|-------------------|-------------------|
-| 1   | John Doe     | [john.doe@example.com](mailto:john.doe@example.com)     | hashed_password_123 | user     | 2025-04-08 10:00:00 | 2025-04-08 10:00:00 |
-| 2   | Jane Smith   | [jane.smith@example.com](mailto:jane.smith@example.com)   | hashed_password_456 | user     | 2025-04-08 10:00:00 | 2025-04-08 10:00:00 |
-| 3   | Provider Inc.| [provider@example.com](mailto:provider@example.com)     | hashed_password_provider | provider | 2025-04-08 10:00:00 | 2025-04-08 10:00:00 |
+| id  | fullName         | email                   | password     | role     |
+|-----|--------------|-------------------------|--------------------|----------|
+| 1   | John Doe     | [john.doe@example.com](mailto:john.doe@example.com)     | password_123 | user     | 
+| 2   | Jane Smith   | [jane.smith@example.com](mailto:jane.smith@example.com)   | password_456 | user     | 
+| 3   | Provider Inc.| [provider@example.com](mailto:provider@example.com)     | password_provider | provider | 
 
 ### Vehicles
 
