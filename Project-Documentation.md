@@ -503,17 +503,9 @@ Each service exposes its API via Spring MVC. Basic frontend forms or interfaces 
 
 ------------------------------------------------------------------------------------------
 
-Deployment:
-
-Setup Instructions:
-Steps to deploy the platform using Docker.
-Environment variables and configuration files.
-Running Locally:
-Instructions for running the platform on a local machine.
 
 Future Enhancements
 
-Planned Features:
-Integration with external payment gateways.
-Support for additional vehicle types.
-Advanced analytics for providers.
+* Integration with external payment gateways.
+* Support for additional vehicle types.
+* Advanced analytics for providers.
